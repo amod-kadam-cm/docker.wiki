@@ -33,6 +33,19 @@ Once installation is done we will review the Docker way of development using
 * Publishing image,Pulling image, running container
 * Container Commands - running container , running container in background , listing containers, stopping container
 
+# Lab - Setting up SWARM cluster for Part 4 of [https://docs.docker.com/get-started/part2/#your-new-development-environment](https://docs.docker.com/get-started/part2/#your-new-development-environment)
+Instructions have been specifically edited to work with EC2 directly.
+
+1. Launch another EC2 instance and ensure docker and docker-compose is installed. (We will create AMI and use it) 
+2. On primary node execute 
+
+`docker swarm init`
+
+3. On WORKER node execute following.
+
+`docker swarm join --token SWMTKN-1-1qz2w46i6juh1pkzdh4x8k77w4z2uda3l6vn90plj4sa1kns9c-5e3mce4509jwlrg1j3jzt46aa 172.30.24.48:2377`
+
+If it works then we should get message like `This node joined a swarm as a worker`
 
 
 
