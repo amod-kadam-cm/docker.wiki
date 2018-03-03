@@ -21,4 +21,10 @@
 **Reduces/Eliminates the inconsistencies across the environments**
 **Increases the resource density**  - Multiple docker containers running on same instance
 
+## Getting Started with Docker 
+Once installation is done we will review the Docker way of development using 
+[https://docs.docker.com/get-started/part2/#your-new-development-environment](https://docs.docker.com/get-started/part2/#your-new-development-environment)
+
+
+
 
