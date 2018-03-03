@@ -92,6 +92,10 @@ to get the containers which are running as part of the service
 
 `docker service ps _<service id/name>_`
 
+# Lab - Part 5
+
+Ensure that the `/home/docker/data` folder is created before deploying stack.
+
 
 
 
