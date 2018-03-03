@@ -47,6 +47,11 @@ Instructions have been specifically edited to work with EC2 directly.
 
 If it works then we should get message like `This node joined a swarm as a worker`
 
+4. Execute following command to get list of nodes
+
+ `docker node ls`
+
+
 
 
 
