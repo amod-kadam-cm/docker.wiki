@@ -62,5 +62,6 @@ This is possible as the network you created is shared between them and load-bala
 
 The reason both IP addresses work is that nodes in a swarm participate in an ingress routing mesh. This ensures that a service deployed at a certain port within your swarm always has that port reserved to itself, no matter what node is actually running the container.
 
+![Routing Mesh of Docker SWARM](https://docs.docker.com/engine/swarm/images/ingress-routing-mesh.png)
 
 
