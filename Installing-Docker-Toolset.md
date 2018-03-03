@@ -1,4 +1,4 @@
-# Welcome to the docker wiki!
+# Installing Docker on EC2
 
 The instructions provided are based on [https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html#install_docker](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html#install_docker)
 
@@ -37,3 +37,17 @@ It should display output similar to following.
 9. Run hell-world image to verify if everything is setup correctly or not
 
 `docker run hello-world`
+
+# Installing Docker Compose
+
+1. Get latest version of docker-comose
+
+`sudo curl -L https://github.com/docker/compose/releases/download/1.19.0/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose`
+
+2. Apply executable permissions to the binary:
+
+`sudo chmod +x /usr/local/bin/docker-compose`
+
+3. Verify installation
+
+`$ docker-compose --version`
