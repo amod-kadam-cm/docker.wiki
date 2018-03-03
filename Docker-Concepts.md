@@ -50,8 +50,17 @@ If it works then we should get message like `This node joined a swarm as a worke
 4. Execute following command to get list of nodes
 
  `docker node ls`
+5. Now deploy the application from SWARM Manager
 
+`docker stack deploy -c docker-compose.yml getstartedlab`
 
+This should deploy containers on two nodes 
+
+6. Now you can access application from any of the node's public ip.
+
+This is possible as the network you created is shared between them and load-balancing.
+
+The reason both IP addresses work is that nodes in a swarm participate in an ingress routing mesh. This ensures that a service deployed at a certain port within your swarm always has that port reserved to itself, no matter what node is actually running the container.
 
 
 
