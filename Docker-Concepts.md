@@ -19,5 +19,6 @@
 **Reduce time required to setup and run application** - 
 
 **Reduces/Eliminates the inconsistencies across the environments**
+**Increases the resource density**  - Multiple docker containers running on same instance
 
 
