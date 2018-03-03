@@ -25,6 +25,15 @@
 Once installation is done we will review the Docker way of development using 
 [https://docs.docker.com/get-started/part2/#your-new-development-environment](https://docs.docker.com/get-started/part2/#your-new-development-environment)
 
+### Containers
+* Images - Creating image, running image, pushing image , pulling image , Tagging image
+* Dockerfile - Purpose , EXPOSE
+* Tagging docker image
+* Connecting to docker hub
+* Publishing image,Pulling image, running container
+* Container Commands - running container , running container in background , listing containers, stopping container
+
+
 
 
 
