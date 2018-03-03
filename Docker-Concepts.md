@@ -64,4 +64,34 @@ The reason both IP addresses work is that nodes in a swarm participate in an ing
 
 ![Routing Mesh of Docker SWARM](https://docs.docker.com/engine/swarm/images/ingress-routing-mesh.png)
 
+7. Iterate the application and deploy
+
+a) Modify the app.py html content and build the new image 
+b) Publish the image as 
+
+`docker build -t get-started:part3 .`
+
+`docker tag get-started:part3  amodkadamcm/get-started:part3`
+
+c) push the image to repository
+
+docker push amodkadamcm/get-started:part3
+
+8. Now run the new version as 
+
+`docker stack deploy -c docker-compose.yml getstartedlab`
+
+9. Verify if new service is deployed correctly or not by visiting the IP addresses of each one.
+
+to get the list of services 
+
+`docker service ls`
+
+to get the containers which are running as part of the service
+
+
+`docker service ps _<service id/name>_`
+
+
+
 
