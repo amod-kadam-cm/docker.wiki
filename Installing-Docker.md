@@ -25,3 +25,11 @@ The instructions provided are based on [https://docs.aws.amazon.com/AmazonECS/la
 7. Verify that the ec2-user can run Docker commands without sudo.
 
 `docker info`
+
+8. Verify Docker version by 
+
+`docker --version` 
+
+It should display output similar to following.
+
+`Docker version 17.09.1-ce, build 3dfb8343b139d6342acfd9975d7f1068b5b1c3d3`
