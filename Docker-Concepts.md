@@ -40,8 +40,7 @@ For detailed instructions refer to
 We will setup the lab on AWS - EC2 and we will go through Part 1 to Part 5. Part 6 is for deployment on various platforms and we are already setting this up on EC2.
 
 
-# Lab - Setting up SWARM cluster for Part 4 of [https://docs.docker.com/get-started/part2/#your-new-development-environment](https://docs.docker.com/get-started/part2/#your-new-development-environment)
-Instructions have been specifically edited to work with EC2 directly.
+**For Setting up SWARM cluster for Part 4** of [https://docs.docker.com/get-started/part2/#your-new-development-environment](https://docs.docker.com/get-started/part2/#your-new-development-environment) refer this wiki as the instructions have been specifically edited to work with EC2 directly.
 
 1. Launch another EC2 instance and ensure docker and docker-compose is installed. (We will create AMI and use it) 
 2. On primary node execute 
@@ -99,9 +98,39 @@ to get the containers which are running as part of the service
 
 `docker service ps _<service id/name>_`
 
-# Lab - Part 5
+**For Part 5**
 
 Ensure that the `/home/docker/data` folder is created before deploying stack.
+
+# Lab - Managing Data in Docker 
+1) Discuss the way data persists with Docker
+
+Let us launch a docker container 
+
+`docker run -it ubuntu  /bin/bash` 
+
+you should connect it to the running container. 
+
+Now create a folder `mkdir amod` and a file inside the folder `touch 1.txt` 
+Now type `exit` from container.
+
+Now connect to the running container using command
+
+`docker exec -it <container_id> bash` 
+
+and verify if the folder and file exists or not. It should exist.
+
+Step 2 - 
+
+Stop the container 
+
+`docker stop f45d075d7d38`
+
+Start the container as 
+
+`docker start f45d075d7d38` and connect to container as earlier and you will not see the earlier files.
+
+
 
 
 
