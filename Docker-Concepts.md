@@ -134,6 +134,10 @@ Step 3 - Remove the container
 
 `docker rm f45d075d7d38` and execute  `docker run -it ubuntu  /bin/bash` so as to launch new container. Check if earlier files exists or not ? It should not exist.
 
+# FAQ
+## Is it possible to move a running container from one node to another ?
+
+
 
 
 
