@@ -120,7 +120,7 @@ Now connect to the running container using command
 
 and verify if the folder and file exists or not. It should exist.
 
-Step 2 - 
+Step 2 - Stopping and Starting Container
 
 Stop the container 
 
@@ -128,7 +128,11 @@ Stop the container
 
 Start the container as 
 
-`docker start f45d075d7d38` and connect to container as earlier and you will not see the earlier files.
+`docker start f45d075d7d38` and connect to container as earlier and you will still see the earlier files.
+
+Step 3 - Remove the container
+
+`docker rm f45d075d7d38` and execute  `docker run -it ubuntu  /bin/bash` so as to launch new container. Check if earlier files exists or not ? It should not exist.
 
 
 
