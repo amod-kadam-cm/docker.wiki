@@ -33,6 +33,13 @@ Once installation is done we will review the Docker way of development using
 * Publishing image,Pulling image, running container
 * Container Commands - running container , running container in background , listing containers, stopping container
 
+# Lab - Getting started with Docker 
+For detailed instructions refer to 
+[https://docs.docker.com/get-started/](https://docs.docker.com/get-started/)
+
+We will setup the lab on AWS - EC2 and we will go through Part 1 to Part 5. Part 6 is for deployment on various platforms and we are already setting this up on EC2.
+
+
 # Lab - Setting up SWARM cluster for Part 4 of [https://docs.docker.com/get-started/part2/#your-new-development-environment](https://docs.docker.com/get-started/part2/#your-new-development-environment)
 Instructions have been specifically edited to work with EC2 directly.
 
