@@ -233,7 +233,14 @@ if you go inside /usr/share/nginx/html folder and try to create a file it will s
 
 **Configure bind propagation**
 
+`$ docker run -d `
+  `-it `
+  `--name devtest `
+  `--mount type=bind,source="$(pwd)"/target,target=/app `
+  `--mount type=bind,source="$(pwd)"/target,target=/app2,readonly,bind-propagation=rslave `
+  `nginx:latest`
 
+In this example if you create /app/foo1 it will be copied to /app2/foo. Does it work ?
 
 # FAQ
 ## Is it possible to move a running container from one node to another ?
