@@ -222,6 +222,19 @@ if you go inside /usr/share/nginx/html folder and try to create a file it will s
 
   `nginx:latest`
 
+
+**Use a read-only bind mount**
+
+`$ docker run -d \`
+  `-it \`
+  `--name devtest \`
+  `--mount type=bind,source="$(pwd)"/target,target=/app,readonly \`
+  `nginx:latest`
+
+**Configure bind propagation**
+
+
+
 # FAQ
 ## Is it possible to move a running container from one node to another ?
 
