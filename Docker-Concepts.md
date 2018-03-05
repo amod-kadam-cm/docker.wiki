@@ -195,6 +195,18 @@ To illustrate this, this example starts an nginx container and populates the new
   `--mount source=nginx-vol,destination=/usr/share/nginx/html \`
   `nginx:latest`
 
+Connect to this container and create a file in the /usr/share/nginx/html folder.
+
+and if you create one more container and mount it you should see the newly created file as well as the content from `/usr/share/nginx/html `
+
+`$ docker run -d \`
+  `--name=nginxtesro \`
+  `--mount source=nginx-vol,destination=/usr/share/nginx/html,readonly \`
+  `nginx:latest`
+
+if you go inside /usr/share/nginx/html folder and try to create a file it will show an error such as 
+
+`touch: cannot touch 'inext.html': Read-only file system`
 
 # FAQ
 ## Is it possible to move a running container from one node to another ?
