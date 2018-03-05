@@ -250,6 +250,15 @@ Using **tmpfs** mount
   `--mount type=tmpfs,destination=/app `
   `nginx:latest`
 
+# Lab - Docker Networks
+
+## Lab - Using bridge network
+
+[https://docs.docker.com/network/network-tutorial-standalone/#use-user-defined-bridge-networks](https://docs.docker.com/network/network-tutorial-standalone/#use-user-defined-bridge-networks)
+
+## Lab - Using Host Network
+
+[https://docs.docker.com/network/network-tutorial-host/](https://docs.docker.com/network/network-tutorial-host/)
 # FAQ
 ## Is it possible to move a running container from one node to another ?
 
