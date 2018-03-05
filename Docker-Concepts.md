@@ -259,6 +259,11 @@ Using **tmpfs** mount
 ## Lab - Using Host Network
 
 [https://docs.docker.com/network/network-tutorial-host/](https://docs.docker.com/network/network-tutorial-host/)
+
+## Lab - Using Overlay Network
+
+[https://docs.docker.com/network/network-tutorial-overlay/](https://docs.docker.com/network/network-tutorial-overlay/)
+
 # FAQ
 ## Is it possible to move a running container from one node to another ?
 
