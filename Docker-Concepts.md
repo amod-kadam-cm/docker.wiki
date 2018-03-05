@@ -134,8 +134,72 @@ Step 3 - Remove the container
 
 `docker rm f45d075d7d38` and execute  `docker run -it ubuntu  /bin/bash` so as to launch new container. Check if earlier files exists or not ? It should not exist.
 
+## Lab - Using volume mount
+
+* Crate Volume , List volumes, mount volume , share volume across container, local driver 
+
+Unlike a bind mount, you can create and manage volumes outside the scope of any container.
+
+Create a volume: 
+`$ docker volume create my-vol`
+
+List volumes:
+`$ docker volume ls`
+
+`local               my-vol`
+
+Inspect a volume:
+`$ docker volume inspect my-vol`
+
+`[`
+    `{`
+        `"Driver": "local",`
+        `"Labels": {},`
+        `"Mountpoint": "/var/lib/docker/volumes/my-vol/_data",`
+        `"Name": "my-vol",`
+        `"Options": {},`
+        `"Scope": "local"`
+    `}`
+`]`
+
+Remove a volume:
+
+`$ docker volume rm my-vol`
+
+**Sharing volume with Container**
+
+The following example mounts the volume myvol2 into /app/ in the container
+
+`$ docker run -d \`
+  `--name devtest \`
+  `--mount source=myvol2,target=/app \`
+  `nginx:latest`
+
+**Start a service with volumes**
+
+The following example starts a nginx service with four replicas, each of which uses a local volume called myvol2
+
+`$ docker service create -d \`
+  `--replicas=4 \`
+  `--name devtest-service \`
+  `--mount source=myvol2,target=/app \`
+  `nginx:latest`
+
+
+If you start a container which creates a new volume, as above, and the container has files or directories in the directory to be mounted (such as /app/ above), the directory’s contents are copied into the volume. The container then mounts and uses the volume, and other containers which use the volume also have access to the pre-populated content.
+
+To illustrate this, this example starts an nginx container and populates the new volume nginx-vol with the contents of the container’s /usr/share/nginx/html directory, which is where Nginx stores its default HTML content.
+
+`$ docker run -d \`
+  `--name=nginxtest \`
+  `--mount source=nginx-vol,destination=/usr/share/nginx/html \`
+  `nginx:latest`
+
+
 # FAQ
 ## Is it possible to move a running container from one node to another ?
+
+
 
 
 
