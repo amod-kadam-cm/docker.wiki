@@ -208,6 +208,20 @@ if you go inside /usr/share/nginx/html folder and try to create a file it will s
 
 `touch: cannot touch 'inext.html': Read-only file system`
 
+# Lab - Using _bind_ mount
+
+**Start a container with a bind mount**
+
+`$ docker run -d `
+
+  `-it `
+
+  `--name devtest `
+
+  `--mount type=bind,source="$(pwd)"/target,target=/app `
+
+  `nginx:latest`
+
 # FAQ
 ## Is it possible to move a running container from one node to another ?
 
