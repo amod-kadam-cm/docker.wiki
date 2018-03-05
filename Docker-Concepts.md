@@ -242,6 +242,14 @@ if you go inside /usr/share/nginx/html folder and try to create a file it will s
 
 In this example if you create /app/foo1 it will be copied to /app2/foo. Does it work ?
 
+Using **tmpfs** mount
+
+`$ docker run -d `
+  `-it `
+  `--name tmptest `
+  `--mount type=tmpfs,destination=/app `
+  `nginx:latest`
+
 # FAQ
 ## Is it possible to move a running container from one node to another ?
 
