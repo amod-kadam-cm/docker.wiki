@@ -310,6 +310,14 @@ This should show `cmtraining`as one of the database.
 
 Select the above database as `use cmtraining`. This database have 'employee' as a table.
 
+Now update the environment variable on WEB SERVER as.
+
+`export DB_HOST=172.30.52.190` and stop and start the webserver.
+
+`apache-tomcat-9.0.0.M9/bin/shutdown.sh`
+
+`apache-tomcat-9.0.0.M9/bin/startup.sh`
+
 
 
 
