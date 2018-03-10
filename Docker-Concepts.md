@@ -323,7 +323,7 @@ Now if you go back to starting page you should be able to login to application.
 
 
 
-Now let us configure our DB server to point to to correct database.
+
 
 # FAQ
 
