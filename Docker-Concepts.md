@@ -264,6 +264,11 @@ Using **tmpfs** mount
 
 [https://docs.docker.com/network/network-tutorial-overlay/](https://docs.docker.com/network/network-tutorial-overlay/)
 
+# Lab - Dockerize the application.
+
+In this lab we are going to use the existing application. The application is setup on DEVELOPMENT environment.
+
+We are going to refer the documentation provided at [https://docs.google.com/document/d/1c_p-F-gUXCBPVzvAESsdLD8XNKTherGJ8XgiCwB4UOI/edit?usp=sharing](https://docs.google.com/document/d/1c_p-F-gUXCBPVzvAESsdLD8XNKTherGJ8XgiCwB4UOI/edit?usp=sharing)
 # FAQ
 ## Is it possible to move a running container from one node to another ?
 
