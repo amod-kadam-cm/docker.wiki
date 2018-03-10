@@ -367,8 +367,9 @@ This way we have two auth services running . One as on VM and another as a docke
 
 We can run one more and many more following this approach achieving significant scale. 
 
-`docker run --env-file env.list -it --rm -p 8082:8080 --name com.cloudmanthan.jersey.auth amod.kadam/tomcatwebserver10018`
+`docker run --env-file env.list -it --rm -p 8082:8080 --name com.cloudmanthan.jersey.auth2 amod.kadam/tomcatwebserver10018`
 
+Now if you go the URL on 8081 i.e. `http://34.200.217.93:8082/com.cloudmanthan.jersey.auth/loginjsp.html` you should be able to login.
 
 
 
