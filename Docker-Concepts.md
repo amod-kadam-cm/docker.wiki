@@ -276,7 +276,15 @@ This server should have Tomcat and Java preinsalled.
 
 2) Launch EC2 server using `amod-mysqldb-codedeployagent - ami-4c3f1e5a` which will work as a DB server. This AMI have 
 
-MySQL preinstalled.
+MySQL pre-installed.
+
+Now connect to web server. Start web server
+
+`/home/ec2-user/apache-tomcat-9.0.0.M9/bin/sh startup.sh`
+
+Go to `http://<public-ip-of-ec2-instance>:8080/com.cloudmanthan.jersey.auth/loginjsp.html`
+
+Enter username as 'amod.kadam' and password as 'password'. This does not work as it is trying to connect to DB which is not configured yet.
 
 # FAQ
 
