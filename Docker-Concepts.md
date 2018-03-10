@@ -320,6 +320,28 @@ Now update the environment variable on WEB SERVER as.
 
 Now if you go back to starting page you should be able to login to application.
 
+# Lab - Dockerize the application
+
+Ensure that Docker is installed on the node where you want to dockerize the application.
+
+1. Copy WAR file to  `cp com.cloudmanthan.jersey.auth.war ~/dockertest/`
+2. Create a Dockerfile  `vim Dockerfile`
+
+Put following content in the Dokcerfile
+
+`# Pull base image
+From tomcat:8-jre8
+
+# Maintainer
+MAINTAINER "Amod Kadam <amod.kadam@gmail.com">
+
+# Copy to image’s tomcat path
+ADD com.cloudmanthan.jersey.auth.war /usr/local/tomcat/webapps`
+
+3. Build Docker image
+`docker build -t amod.kadam/tomcatwebserver10018`
+
+
 
 
 
