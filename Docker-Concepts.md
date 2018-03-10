@@ -286,6 +286,36 @@ Go to `http://<public-ip-of-ec2-instance>:8080/com.cloudmanthan.jersey.auth/logi
 
 Enter username as 'amod.kadam' and password as 'password'. This does not work as it is trying to connect to DB which is not configured yet.
 
+Now connect to DB server. 
+
+Check if mysql is running or not on the server. 
+
+`mysqladmin -u root -p status`
+
+Password is `cloudmanthan`.
+
+If it is running correctly then it should show us an output such as 
+
+`Uptime: 794  Threads: 1  Questions: 4  Slow queries: 0  Opens: 33  Flush tables: 1  Open tables: 26  Queries per second avg: 0.005`
+
+Alternatively you can execute following command 
+`sudo  service mysqld status` 
+which should show an output like the following
+
+`mysqld (pid  2952) is running...`
+
+Connect to mysql as `mysql -u root -pcloudmanthan` and run `show databases`.
+
+This should show `cmtraining`as one of the database.
+
+Select the above database as `use cmtraining`. This database have 'employee' as a table.
+
+
+
+
+
+Now let us configure our DB server to point to to correct database.
+
 # FAQ
 
 
