@@ -339,10 +339,35 @@ MAINTAINER "Amod Kadam <amod.kadam@gmail.com">
 ADD com.cloudmanthan.jersey.auth.war /usr/local/tomcat/webapps`
 
 3. Build Docker image
-`docker build -t amod.kadam/tomcatwebserver10018`
+`docker build -t amod.kadam/tomcatwebserver10018 .` (note the . which indicates the current folder)
 
+Run the container.
 
+`#--rm = automatically remove container after it exits`
+`docker run -it --rm -p 8081:8080 --name com.cloudmanthan.jersey.auth amod.kadam/tomcatwebserver10018/`
 
+Now try to login to http://34.200.217.93:8081/com.cloudmanthan.jersey.auth/loginjsp.html
+
+This is not working !
+
+Also docker should have access to environment variables or values while it is running but that is not the case. So we will create a file `env.list` and will list all the variables.
+
+DB_HOST=172.30.52.190
+DB_PORT=3306
+DB_NAME=cmtraining
+DB_USER=amodkadam
+DB_PASSWORD=cloudmanthan
+
+and run the following command. 
+`docker run --env-file env.list -it --rm -p 8081:8080 --name com.cloudmanthan.jersey.auth amod.kadam/tomcatwebserver10018`
+
+Now if you go the URL on 8081 i.e. http://34.200.217.93:8081/com.cloudmanthan.jersey.auth/loginjsp.html you should be able to login.
+
+This way we have two auth services running . One as on VM and another as a docker container.
+
+We can run one more and many more following this approach achieving significant scale. 
+
+`docker run --env-file env.list -it --rm -p 8082:8080 --name com.cloudmanthan.jersey.auth amod.kadam/tomcatwebserver10018`
 
 
 
