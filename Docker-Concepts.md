@@ -318,6 +318,7 @@ Now update the environment variable on WEB SERVER as.
 
 `apache-tomcat-9.0.0.M9/bin/startup.sh`
 
+Now if you go back to starting page you should be able to login to application.
 
 
 
