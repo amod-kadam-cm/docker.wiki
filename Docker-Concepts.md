@@ -269,7 +269,18 @@ Using **tmpfs** mount
 In this lab we are going to use the existing application. The application is setup on DEVELOPMENT environment.
 
 We are going to refer the documentation provided at. Refer Part II. [https://docs.google.com/document/d/1c_p-F-gUXCBPVzvAESsdLD8XNKTherGJ8XgiCwB4UOI/edit?usp=sharing](https://docs.google.com/document/d/1c_p-F-gUXCBPVzvAESsdLD8XNKTherGJ8XgiCwB4UOI/edit?usp=sharing)
+
+## Lab - Moving to AWS as a first step 
+1) Launch EC2 server using `httpd-tomcat9-java8-codedeployagen281017 (ami-15e6456f)` which will work as a web server
+This server should have Tomcat and Java preinsalled.
+
+2) Launch EC2 server using `amod-mysqldb-codedeployagent - ami-4c3f1e5a` which will work as a DB server. This AMI have 
+
+MySQL preinstalled.
+
 # FAQ
+
+
 ## Is it possible to move a running container from one node to another ?
 
 
